@@ -21,6 +21,7 @@ function Navbar() {
 
           {isAuth && (
             <>
+              <NavItem text="AI 助手" icon="ion-android-star" url="/ai-assistant" />
               <NavItem text="New Article" icon="ion-compose" url="/editor" />
               <DropdownMenu />
             </>

@@ -18,6 +18,7 @@ import ProfileArticles from "./routes/Profile/ProfileArticles";
 import ProfileFavArticles from "./routes/Profile/ProfileFavArticles";
 import Settings from "./routes/Settings";
 import SignUp from "./routes/SignUp";
+import AIAssistant from "./routes/AIAssistant/AIAssistant";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
@@ -46,6 +47,8 @@ ReactDOM.createRoot(document.getElementById("root")).render(
               <Route index element={<ProfileArticles />} />
               <Route path="favorites" element={<ProfileFavArticles />} />
             </Route>
+
+            <Route path="ai-assistant" element={<AIAssistant />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>
