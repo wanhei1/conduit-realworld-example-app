@@ -35,6 +35,7 @@ function Article() {
           <ArticlesButtons article={article} setArticle={setArticle} />
         </ArticleMeta>
         <span>阅读量：{article.viewsCount}</span>
+        <span>字数：{article.wordCount}</span>
       </BannerContainer>
 
       <div className="container page">
