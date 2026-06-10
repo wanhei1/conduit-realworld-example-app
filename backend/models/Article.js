@@ -48,6 +48,7 @@ module.exports = (sequelize, DataTypes) => {
       description: DataTypes.TEXT,
       body: DataTypes.TEXT,
       viewsCount: DataTypes.INTEGER,
+      likesCount: DataTypes.INTEGER,
     },
     {
       sequelize,
