@@ -35,6 +35,7 @@ function ArticlesPreview({ articles, loading, updateArticles }) {
             <h1>{article.title}</h1>
             <p>{article.description}</p>
             <span>Read more...</span>
+            <span>阅读量: {article.viewsCount}</span>
             <ArticleTags tagList={article.tagList} />
           </Link>
         </div>

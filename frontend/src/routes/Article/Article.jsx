@@ -34,6 +34,7 @@ function Article() {
         <ArticleMeta author={author} createdAt={createdAt}>
           <ArticlesButtons article={article} setArticle={setArticle} />
         </ArticleMeta>
+        <span>阅读量：{article.viewsCount}</span>
       </BannerContainer>
 
       <div className="container page">
