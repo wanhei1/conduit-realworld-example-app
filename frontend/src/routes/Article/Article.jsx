@@ -35,6 +35,8 @@ function Article() {
           <ArticlesButtons article={article} setArticle={setArticle} />
         </ArticleMeta>
         <span>阅读量：{article.viewsCount}</span>
+        <span>评分：{article.score}</span>
+        <span>点赞数：{article.likesCount}</span>
       </BannerContainer>
 
       <div className="container page">
