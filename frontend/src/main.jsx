@@ -19,6 +19,7 @@ import ProfileFavArticles from "./routes/Profile/ProfileFavArticles";
 import Settings from "./routes/Settings";
 import SignUp from "./routes/SignUp";
 import AIAssistant from "./routes/AIAssistant/AIAssistant";
+import About from "./routes/About";
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
@@ -49,6 +50,7 @@ ReactDOM.createRoot(document.getElementById("root")).render(
             </Route>
 
             <Route path="ai-assistant" element={<AIAssistant />} />
+            <Route path="about" element={<About />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>
